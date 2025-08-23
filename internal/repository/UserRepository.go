@@ -16,7 +16,7 @@ type InMemoryUserRepository struct {
 func NewInMemoryUserRepository() *InMemoryUserRepository {
 	return &InMemoryUserRepository{
 		users: map[int]*model.User{
-			1: {ID: 1, Name: "Andrej", Email: "andrej@example.com"},
+			1: {ID: 1, Name: "Алиса Пупсик", Email: "alisa@example.com"},
 		},
 	}
 }
